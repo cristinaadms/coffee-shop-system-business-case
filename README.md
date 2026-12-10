@@ -4,7 +4,7 @@
 > Uma análise financeira para apoiar essa decisão com números, e não com achismos.
 
 ![Status](https://img.shields.io/badge/Status-Em%20Andamento-yellow)
-![Ferramenta](https://img.shields.io/badge/ferramenta-Google%20Planilhas-34A853)
+![Ferramenta](https://img.shields.io/badge/Ferramenta-Google%20Planilhas-34A853)
 ![Dados](https://img.shields.io/badge/Dados-Fict%C3%ADcios-lightgrey)
 
 ---
@@ -94,4 +94,4 @@ coffee-shop-system-business-case/
 
 **Aviso:** este é um projeto conceitual de portfólio. A empresa, os valores e os dados são fictícios e foram criados para fins de aprendizado.
 
-**Autora:** Cristina · [LinkedIn](#) · [GitHub](https://github.com/cristinaadms)
+**Autora:** Cristina · [LinkedIn](https://www.linkedin.com/in/cristina-moura-a2a94a266/) · [GitHub](https://github.com/cristinaadms)
