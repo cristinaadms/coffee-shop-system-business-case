@@ -94,4 +94,4 @@ coffee-shop-system-business-case/
 
 **Aviso:** este é um projeto conceitual de portfólio. A empresa, os valores e os dados são fictícios e foram criados para fins de aprendizado.
 
-**Autora:** Cristina · [LinkedIn](https://www.linkedin.com/in/cristina-moura-a2a94a266/) · [GitHub](https://github.com/cristinaadms)
+**Autora:** Cristina Moura · [LinkedIn](https://www.linkedin.com/in/cristina-moura-a2a94a266/) · [GitHub](https://github.com/cristinaadms)
