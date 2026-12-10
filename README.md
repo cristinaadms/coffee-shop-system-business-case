@@ -73,6 +73,7 @@ coffee-shop-system-business-case/
 ├── business-case.xlsx      # Modelo financeiro
 ├── dados/                  # Dados fictícios de entrada (CSV)
 ├── imagens/                # Prints e gráficos
+├── logo/                   # Logo da cafeteria
 └── relatorio/              # Resumo executivo (PDF)
 ```
 
