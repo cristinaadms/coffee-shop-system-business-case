@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo/bean-and-co-coffee.png" alt="Logo da Bean & Co. Coffee" width="180">
+  <img src="logo/bean-and-co-coffee.png" alt="Logo da Bean & Co. Coffee" width="500">
 </p>
 
 # Coffee Shop System – Business Case
