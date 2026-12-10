@@ -11,13 +11,13 @@
 
 ## Visão geral
 
-A **Bule & Broa** é uma cafeteria fictícia no Brasil. Hoje, vendas, estoque, contas a pagar e contas a receber são controlados em planilhas e cadernos. Isso gera retrabalho, perdas de estoque, taxas de cartão que ninguém confere e um saldo bancário que raramente bate com os registros.
+A **Bean & Co. Coffee** é uma cafeteria fictícia no Brasil. Hoje, vendas, estoque, contas a pagar e contas a receber são controlados em planilhas e cadernos. Isso gera retrabalho, perdas de estoque, taxas de cartão que ninguém confere e um saldo bancário que raramente bate com os registros.
 
 A dona está avaliando um **sistema de gestão (PDV + ERP para food service)**. Este projeto monta o **business case** desse investimento: quanto custa, quanto traz de retorno e se vale a pena.
 
 ## Pergunta de negócio
 
-> *Investir em um sistema de gestão se paga para a Bule & Broa em até 3 anos? Se sim, em quanto tempo?*
+> *Investir em um sistema de gestão se paga para a Bean & Co. Coffee em até 3 anos? Se sim, em quanto tempo?*
 
 ## Objetivos
 
