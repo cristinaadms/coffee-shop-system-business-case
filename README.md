@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo/bean-and-co-coffee.png" alt="Logo da Bean & Co. Coffee" width="180">
+</p>
+
 # Coffee Shop System – Business Case
 
 > **Uma cafeteria pequena deve trocar suas planilhas por um sistema de gestão?**
