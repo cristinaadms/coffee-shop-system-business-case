@@ -3,9 +3,9 @@
 > **Uma cafeteria pequena deve trocar suas planilhas por um sistema de gestão?**
 > Uma análise financeira para apoiar essa decisão com números, e não com achismos.
 
-![Status](https://img.shields.io/badge/status-em%20andamento-yellow)
+![Status](https://img.shields.io/badge/Status-Em%20Andamento-yellow)
 ![Ferramenta](https://img.shields.io/badge/ferramenta-Google%20Planilhas-34A853)
-![Dados](https://img.shields.io/badge/dados-fict%C3%ADcios-lightgrey)
+![Dados](https://img.shields.io/badge/Dados-Fict%C3%ADcios-lightgrey)
 
 ---
 
